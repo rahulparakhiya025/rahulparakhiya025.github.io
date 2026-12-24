@@ -2861,7 +2861,7 @@
 /* Action row: round preview button + labelled store pill */
 #project .portfolio-btn { gap: .6rem; align-items: center; }
 
-#project .portfolio-btn a:nth-child(2) {
+#project .portfolio-btn a.btn {
     width: auto;
     padding: 0 1.1rem;
     border-radius: 50px;
@@ -2872,27 +2872,27 @@
     gap: .5rem;
 }
 
-#project .portfolio-btn a:nth-child(2) i { display: none; }
+#project .portfolio-btn a.btn i { display: none; }
 
-#project .portfolio-btn a:nth-child(2)::before {
+#project .portfolio-btn a.btn::before {
     font-family: "Font Awesome 5 Brands";
     font-weight: 400;
     content: "\f179";
     font-size: 1rem;
 }
 
-#project .portfolio-btn a:nth-child(2)::after { content: "View on App Store"; }
+#project .portfolio-btn a.btn::after { content: "View on App Store"; }
 
-#project .portfolio-btn a[data-action-label]::before {
+#project .portfolio-btn a.btn[data-action-label]::before {
     font-family: "Font Awesome 5 Free";
     font-weight: 900;
     content: "\f0c1";
     font-size: .8rem;
 }
 
-#project .portfolio-btn a[data-action-label]::after { content: attr(data-action-label); }
+#project .portfolio-btn a.btn[data-action-label]::after { content: attr(data-action-label); }
 
-#project .portfolio-btn a:nth-child(2):hover { color: var(--dark); background: var(--secondary); transform: translateY(-3px); }
+#project .portfolio-btn a.btn:hover { color: var(--dark); background: var(--secondary); transform: translateY(-3px); }
 
 /* All-projects popup: match the 4:5 artwork */
 .project-gallery-image { aspect-ratio: 4 / 5; }
@@ -3157,3 +3157,14 @@
         column-gap: 2.5rem;
     }
 }
+
+/* Equal-height project slides */
+.portfolio-carousel .owl-stage{display:flex;}
+.portfolio-carousel .owl-item{display:flex;flex-direction:column;}
+
+/* Project artwork is landscape (16:9); category chip sits left so it never covers a logo */
+#project .portfolio-image{aspect-ratio:16/9;height:auto;}
+#project .portfolio-img::after{display:none;}
+#project .portfolio-chip{left:14px;right:auto;}
+
+#project .portfolio-btn{justify-content:center;}
