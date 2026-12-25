@@ -4,7 +4,9 @@
 <head>
     <meta charset="utf-8">
     <title>Rahul Parakhiya · Backend &amp; Full-Stack Developer</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link rel="icon" type="image/png" href="img/rp-icon-64.png">
+    <link rel="apple-touch-icon" href="img/rp-icon-180.png">
+    <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
     <meta name="description" content="Backend and full-stack developer working with Node.js, TypeScript, Laravel, PHP and MySQL to build scalable APIs, SaaS platforms and web applications.">
     <link rel="canonical" href="https://rahulparakhiya025.github.io/">
     <meta name="author" content="Rahul Parakhiya">
@@ -29,6 +31,8 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <!-- Template Stylesheet -->
     <link href="css/style.css" rel="stylesheet">
+    <link href="css/mobile.css" rel="stylesheet">
+    <meta name="theme-color" content="#6244C5">
 </head>
 
 <body>
@@ -53,13 +57,14 @@
                     <a href="#skill" class="nav-item nav-link">Skills</a>
                     <a href="#service" class="nav-item nav-link">Expertise</a>
                     <a href="#project" class="nav-item nav-link">Projects</a>
+                    <a href="case-studies.html" class="nav-item nav-link">Case Studies</a>
                     <a href="#testimonial" class="nav-item nav-link">Testimonials</a>
                     <a href="#contact" class="nav-item nav-link">Contact</a>
                 </div>
-                <a href="#contact" class="btn btn-primary nav-cta d-lg-none">Let's Connect</a>
+                <a href="assets/Rahul_Parakhiya_Resume.pdf" download class="btn btn-primary nav-cta d-lg-none"><i class="fas fa-download me-2" aria-hidden="true"></i>Download CV</a>
             </div>
             <span class="nav-side nav-side-end d-none d-lg-flex">
-                <a href="#contact" class="btn btn-primary nav-cta">Let's Connect</a>
+                <a href="assets/Rahul_Parakhiya_Resume.pdf" download class="btn btn-primary nav-cta"><i class="fas fa-download me-2" aria-hidden="true"></i>Download CV</a>
             </span>
         </div>
     </nav>
@@ -75,7 +80,7 @@
                     <p class="hero-rotator" aria-label="Focus areas">Building <span id="rotator" data-words="scalable backend systems|robust REST APIs|SaaS platforms|web applications">scalable backend systems</span></p>
                     <p class="hero-lead">I build scalable backend systems, robust APIs and dynamic web applications that solve real business problems, specializing in Node.js, TypeScript, Laravel and database architecture.</p>
                     <div class="hero-actions">
-                        <a href="#project" class="btn btn-primary hero-btn">View my work</a>
+                        <a href="assets/Rahul_Parakhiya_Resume.pdf" download class="btn btn-primary hero-btn"><i class="fas fa-download me-2" aria-hidden="true"></i>Download CV</a>
                         <a href="#contact" class="btn btn-outline-primary hero-btn">Let's connect</a>
                     </div>
                     <dl class="hero-stats">
@@ -88,7 +93,7 @@
                 <div class="col-lg-5 wow fadeInRight" data-wow-delay="0.3s">
                     <div class="hero-visual">
                         <div class="hero-photo">
-                            <img src="img/rahul.webp" alt="Rahul Parakhiya" width="540" height="684">
+                            <img src="img/rahul-blazer.webp" alt="Rahul Parakhiya" width="1024" height="1385">
                         </div>
                         <div class="hero-chip hero-chip-top"><i class="fab fa-node-js" aria-hidden="true"></i><span>Node.js · TypeScript · Laravel</span></div>
                         <div class="hero-chip hero-chip-bottom"><i class="fas fa-shield-alt" aria-hidden="true"></i><span>JWT · MFA · Secure auth</span></div>
@@ -107,25 +112,112 @@
         </div>
     </section>
 
+    <!-- Proof of impact -->
+    <section class="section impact" id="impact" aria-labelledby="impact-heading">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-eyebrow">Proof of impact</span>
+                <h2 class="section-title" id="impact-heading">Numbers that show the platforms <span class="hl">work in the real world</span></h2>
+                <p class="text-muted mb-0">Audience figures for whole platforms I have worked on, from their project summaries.</p>
+            </div>
+            <div class="impact-grid">
+                <article class="impact-card impact-revenue impact-wide reveal">
+                    <span class="about-orb about-orb-1" aria-hidden="true"></span>
+                    <div class="impact-tag"><i class="fas fa-basketball-ball" aria-hidden="true"></i>Flagship platform</div>
+                    <h3>LNB: French professional basketball</h3>
+                    <p>Backend APIs for matches, competitions, teams and players, with third-party sports data, Redis caching, push notifications and secure authentication.</p>
+                    <dl class="impact-figures">
+                        <div><dt>3.3M</dt><dd>Website active users (+322.5%)</dd></div>
+                        <div><dt>13M</dt><dd>Page views (+52.2%)</dd></div>
+                        <div><dt>37K+</dt><dd>User sign-ups</dd></div>
+                    </dl>
+                    <p class="impact-source">Website figures are year on year. Figures cover the whole platform.</p>
+                </article>
+                <article class="impact-card reveal" style="--d:100ms">
+                    <div class="impact-tag"><i class="fas fa-users" aria-hidden="true"></i>User base</div>
+                    <h3>Gloucestershire Cricket</h3>
+                    <div class="impact-big"><span data-count="428">428</span>K</div>
+                    <p class="impact-label">website active users, up 144.4% year on year</p>
+                    <ul class="impact-mini">
+                        <li><strong>1.8M</strong> page views</li>
+                        <li><strong>+83.8%</strong> page view growth</li>
+                    </ul>
+                    <p class="impact-source">Website key metrics.</p>
+                </article>
+                <article class="impact-card reveal" style="--d:0ms">
+                    <div class="impact-tag"><i class="fas fa-chart-line" aria-hidden="true"></i>Growth</div>
+                    <h3>LNB: website audience</h3>
+                    <div class="impact-ring">
+                        <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="ring-bg" cx="50" cy="50" r="42"></circle><circle class="ring-fg" cx="50" cy="50" r="42" style="--off:0.13"></circle></svg>
+                        <div class="impact-ring-text">+<span data-count="322">322</span>%</div>
+                    </div>
+                    <p class="impact-label">Year-on-year growth in website active users.</p>
+                    <p class="impact-source">LNB website key metrics.</p>
+                </article>
+                <article class="impact-card impact-wide reveal" style="--d:100ms">
+                    <div class="impact-tag"><i class="fas fa-project-diagram" aria-hidden="true"></i>Platform and ecosystem</div>
+                    <h3>APIs and integrations across sports brands</h3>
+                    <p>REST API development and third-party integrations for cricket club websites and training platforms.</p>
+                    <dl class="impact-figures impact-figures-light">
+                        <div><dt>143K</dt><dd>Glamorgan Cricket active users</dd></div>
+                        <div><dt>371K</dt><dd>Glamorgan Cricket page views</dd></div>
+                        <div><dt>34K+</dt><dd>LNB app downloads</dd></div>
+                    </dl>
+                </article>
+            </div>
+        </div>
+    </section>
+
     <!-- About -->
     <section class="container-xxl section" id="about">
         <div class="container">
-            <div class="section-head reveal"><span class="section-eyebrow">About me</span><h2 class="section-title">Reliable, scalable software built around <span class="hl">business needs</span></h2></div>
+            <div class="section-head reveal">
+                <span class="section-eyebrow">About me</span>
+                <h2 class="section-title">Reliable backends, from first requirement to <span class="hl">production release</span></h2>
+            </div>
             <div class="row g-4">
                 <div class="col-lg-5 reveal" style="--d:50ms">
                     <div class="about-highlight">
                         <span class="about-orb about-orb-1" aria-hidden="true"></span>
                         <span class="about-orb about-orb-2" aria-hidden="true"></span>
-                        <p class="about-highlight-text">I'm a software developer focused on backend development, API engineering, database management and SaaS architecture. I've worked on sports technology platforms, enterprise CMS solutions, authentication systems, third-party integrations and business websites.</p>
-                        <p class="about-highlight-text">I enjoy understanding complex requirements, designing efficient solutions, debugging hard problems and improving performance and security.</p>
+                        <div class="about-years"><span data-count="4.5" data-decimals="1">4.5</span><sup>+</sup></div>
+                        <p class="about-years-label">years of backend development</p>
+                        <p class="about-highlight-text">I contribute across the backend lifecycle: solution design, API development, database work, third-party integration, release and optimization. My focus is maintainable code, dependable performance and secure systems built with frontend, QA and product partners.</p>
+                        <a class="btn btn-light about-cta" href="case-studies.html">Explore case studies <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></a>
                     </div>
                 </div>
-                <div class="col-lg-7"><div class="row g-4 h-100">
-                    <div class="col-sm-6 reveal" style="--d:100ms"><article class="about-feature"><span class="about-feature-icon"><i class="fas fa-route" aria-hidden="true"></i></span><h3>Backend Engineering</h3><p>Scalable APIs and server-side architecture.</p></article></div>
-                    <div class="col-sm-6 reveal" style="--d:200ms"><article class="about-feature"><span class="about-feature-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span><h3>SaaS Development</h3><p>Modular and multi-platform software systems.</p></article></div>
-                    <div class="col-sm-6 reveal" style="--d:300ms"><article class="about-feature"><span class="about-feature-icon"><i class="fas fa-database" aria-hidden="true"></i></span><h3>Database Engineering</h3><p>Database design, optimization and caching.</p></article></div>
-                    <div class="col-sm-6 reveal" style="--d:400ms"><article class="about-feature"><span class="about-feature-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span><h3>Security &amp; Authentication</h3><p>Secure authentication and application protection.</p></article></div>
-                </div></div>
+                <div class="col-lg-7">
+                    <div class="row g-4 h-100">
+                        <div class="col-sm-6 reveal" style="--d:100ms">
+                            <article class="about-feature">
+                                <span class="about-feature-icon"><i class="fas fa-route" aria-hidden="true"></i></span>
+                                <h3>End-to-End Ownership</h3>
+                                <p>Take features from technical planning through implementation, testing, release and post-release improvement.</p>
+                            </article>
+                        </div>
+                        <div class="col-sm-6 reveal" style="--d:200ms">
+                            <article class="about-feature">
+                                <span class="about-feature-icon"><i class="fas fa-people-arrows" aria-hidden="true"></i></span>
+                                <h3>Collaborative Delivery</h3>
+                                <p>Work with frontend, product and QA teams to clarify requirements, weigh trade-offs and ship dependable features.</p>
+                            </article>
+                        </div>
+                        <div class="col-sm-6 reveal" style="--d:300ms">
+                            <article class="about-feature">
+                                <span class="about-feature-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+                                <h3>Scalable Architecture</h3>
+                                <p>Modular and MVC architecture keep features reusable and easy to maintain as platforms grow.</p>
+                            </article>
+                        </div>
+                        <div class="col-sm-6 reveal" style="--d:400ms">
+                            <article class="about-feature">
+                                <span class="about-feature-icon"><i class="fas fa-rocket" aria-hidden="true"></i></span>
+                                <h3>Reliable Performance</h3>
+                                <p>Redis caching, query optimization and background jobs, backed by debugging and security monitoring.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -133,20 +225,116 @@
     <!-- Skills & Experience -->
     <div class="container-xxl section" id="skill">
         <div class="container">
-            <div class="section-head reveal"><span class="section-eyebrow">Skills &amp; experience</span><h2 class="section-title">Technical <span class="hl">skills</span></h2></div>
-            <div class="row g-3">
-                <div class="col-md-6 col-lg-4 reveal" style="--d:0ms"><article class="sk-card h-100"><header><span class="sk-icon"><i class="fas fa-server" aria-hidden="true"></i></span><h3>Backend Development</h3></header><ul class="sk-chips"><li>Node.js</li><li>TypeScript</li><li>JavaScript</li><li>Express.js</li><li>PHP</li><li>Laravel</li><li>REST APIs</li></ul></article></div>
-                <div class="col-md-6 col-lg-4 reveal" style="--d:60ms"><article class="sk-card h-100"><header><span class="sk-icon"><i class="fas fa-database" aria-hidden="true"></i></span><h3>Database &amp; Caching</h3></header><ul class="sk-chips"><li>MySQL</li><li>Sequelize ORM</li><li>Redis</li><li>Database design</li><li>Query optimization</li></ul></article></div>
-                <div class="col-md-6 col-lg-4 reveal" style="--d:120ms"><article class="sk-card h-100"><header><span class="sk-icon"><i class="fas fa-desktop" aria-hidden="true"></i></span><h3>Frontend &amp; CMS</h3></header><ul class="sk-chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>WordPress</li><li>Elementor</li><li>Laravel Blade</li></ul></article></div>
-                <div class="col-md-6 col-lg-4 reveal" style="--d:180ms"><article class="sk-card h-100"><header><span class="sk-icon"><i class="fas fa-cloud" aria-hidden="true"></i></span><h3>Cloud &amp; DevOps</h3></header><ul class="sk-chips"><li>AWS ECS</li><li>AWS S3</li><li>AWS SES</li><li>CloudFront</li><li>Git</li><li>GitHub</li></ul></article></div>
-                <div class="col-md-6 col-lg-4 reveal" style="--d:240ms"><article class="sk-card h-100"><header><span class="sk-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span><h3>Security &amp; Authentication</h3></header><ul class="sk-chips"><li>JWT</li><li>Multi-factor authentication</li><li>OAuth / SSO</li><li>Session management</li><li>Redis locks</li><li>Security monitoring</li></ul></article></div>
-                <div class="col-md-6 col-lg-4 reveal" style="--d:300ms"><article class="sk-card h-100"><header><span class="sk-icon"><i class="fas fa-code-branch" aria-hidden="true"></i></span><h3>Development Practices</h3></header><ul class="sk-chips"><li>Modular architecture</li><li>MVC</li><li>API integration</li><li>Background jobs</li><li>Cron jobs</li><li>Refactoring</li><li>Debugging</li><li>Performance optimization</li></ul></article></div>
+            <div class="section-head reveal">
+                <span class="section-eyebrow">Skills &amp; experience</span>
+                <h2 class="section-title">Hands-on backend depth, <span class="hl">proven in production</span></h2>
+                <p class="text-muted mb-0">Backend development, databases, API integration, security and delivery.</p>
             </div>
-            <div class="tl mt-5 reveal">
-                <article class="tl-item"><div class="tl-card">
-                    <div class="tl-head"><span class="tl-badge"><i class="fas fa-briefcase" aria-hidden="true"></i></span><div class="tl-title"><h4>Software Developer</h4><span class="tl-org">Enterprise software, backend architecture, APIs and SaaS platforms</span></div></div>
-                    <ul class="tl-list"><li>Developing and maintaining scalable REST APIs using Node.js and TypeScript.</li><li>Building modular backend architecture for multi-platform SaaS applications.</li><li>Managing databases with MySQL and Sequelize ORM.</li><li>Implementing Redis caching and distributed locking.</li><li>Developing authentication, MFA, session management and security features.</li><li>Integrating third-party services and cloud infrastructure.</li><li>Improving application performance, reliability and security.</li><li>Collaborating with frontend developers, QA and product teams.</li></ul>
-                </div></article>
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <h3 class="sk-subtitle reveal"><i class="fas fa-layer-group" aria-hidden="true"></i>Core competencies</h3>
+                    <div class="row g-3">
+                        <div class="col-md-6 reveal" style="--d:0ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-server" aria-hidden="true"></i></span><h3>Backend Development</h3></header>
+                                <ul class="sk-chips"><li>Node.js</li><li>TypeScript</li><li>Express.js</li><li>PHP</li><li>Laravel</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:60ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-sitemap" aria-hidden="true"></i></span><h3>Architecture</h3></header>
+                                <ul class="sk-chips"><li>MVC</li><li>Modular architecture</li><li>SaaS</li><li>Multi-tenant</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:120ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-plug" aria-hidden="true"></i></span><h3>APIs &amp; Services</h3></header>
+                                <ul class="sk-chips"><li>REST APIs</li><li>Third-party APIs</li><li>Push notifications</li><li>Cron jobs</li><li>Background jobs</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:180ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span><h3>Security &amp; Auth</h3></header>
+                                <ul class="sk-chips"><li>JWT</li><li>MFA</li><li>OAuth / SSO</li><li>Session management</li><li>Redis locks</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:240ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-database" aria-hidden="true"></i></span><h3>Data &amp; Caching</h3></header>
+                                <ul class="sk-chips"><li>MySQL</li><li>Sequelize ORM</li><li>Redis</li><li>Database design</li><li>Query optimization</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:300ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-vial" aria-hidden="true"></i></span><h3>Quality &amp; Performance</h3></header>
+                                <ul class="sk-chips"><li>Debugging</li><li>Refactoring</li><li>Performance optimization</li><li>Security monitoring</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:360ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-cloud" aria-hidden="true"></i></span><h3>Cloud &amp; Tools</h3></header>
+                                <ul class="sk-chips"><li>AWS ECS</li><li>AWS S3</li><li>AWS SES</li><li>CloudFront</li><li>Git</li><li>GitHub</li></ul>
+                            </article>
+                        </div>
+                        <div class="col-md-6 reveal" style="--d:420ms">
+                            <article class="sk-card">
+                                <header><span class="sk-icon"><i class="fas fa-desktop" aria-hidden="true"></i></span><h3>Frontend &amp; CMS</h3></header>
+                                <ul class="sk-chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>WordPress</li><li>Elementor</li><li>Blade</li></ul>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 reveal" style="--d:100ms">
+                    <ul class="nav nav-pills sk-tabs" role="tablist">
+                        <li class="nav-item" role="presentation"><button type="button" class="nav-link active" id="experience-tab" data-bs-toggle="pill" data-bs-target="#tab-1" role="tab" aria-controls="tab-1" aria-selected="true"><i class="fas fa-briefcase me-2" aria-hidden="true"></i>Experience</button></li>
+                        <li class="nav-item" role="presentation"><button type="button" class="nav-link" id="education-tab" data-bs-toggle="pill" data-bs-target="#tab-2" role="tab" aria-controls="tab-2" aria-selected="false"><i class="fas fa-graduation-cap me-2" aria-hidden="true"></i>Education</button></li>
+                    </ul>
+                    <div class="tab-content">
+                        <div id="tab-1" class="tab-pane fade show active" role="tabpanel" aria-labelledby="experience-tab">
+                            <div class="tl">
+                                <article class="tl-item">
+                                    <div class="tl-card">
+                                        <div class="tl-head">
+                                            <img class="tl-badge" src="img/yellow-panther.png" alt="Yellow Panther logo" width="160" height="160" style="background:transparent;object-fit:contain;padding:0">
+                                            <div class="tl-title"><h4>Senior Backend Developer</h4><a href="https://www.yellowpanther.io/" target="_blank" rel="noopener noreferrer">Yellow Panther</a></div>
+                                            <span class="tl-date tl-current"><span class="tl-live" aria-hidden="true"></span>Sep 2023 – Present</span>
+                                        </div>
+                                        <ul class="tl-list"><li>Develop and maintain <strong>REST APIs</strong> with Node.js and TypeScript for sports platforms, including <strong>LNB</strong> and county cricket websites.</li><li>Build modular backend architecture for <strong>multi-platform SaaS</strong> applications, with MySQL and Sequelize ORM.</li><li>Implement <strong>Redis caching</strong>, distributed locking, scheduled jobs and push notifications.</li><li>Deliver <strong>authentication, MFA and session management</strong>, and integrate third-party services and cloud infrastructure.</li></ul>
+                                        <ul class="sk-chips tl-stack" aria-label="Tech stack"><li>Node.js</li><li>TypeScript</li><li>Express.js</li><li>MySQL</li><li>Sequelize</li><li>Redis</li><li>AWS</li></ul>
+                                    </div>
+                                </article>
+                                <article class="tl-item">
+                                    <div class="tl-card">
+                                        <div class="tl-head">
+                                            <img class="tl-badge" src="img/technocomet.png" alt="Technocomet Solutions logo" width="160" height="160" style="background:#fff;border:1px solid #ECEAF5;object-fit:contain;padding:0">
+                                            <div class="tl-title"><h4>Backend Developer</h4><a href="https://technocometsolutions.com/" target="_blank" rel="noopener noreferrer">Technocomet Solutions</a></div>
+                                            <span class="tl-date">Mar 2022 – Aug 2023</span>
+                                        </div>
+                                        <ul class="tl-list"><li>Worked on software development with a proactive approach to technical challenges.</li><li>Learned new technologies quickly and focused on delivering dependable work.</li></ul>
+                                        <ul class="sk-chips tl-stack" aria-label="Tech stack"><li>PHP</li><li>Laravel</li><li>MySQL</li></ul>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                        <div id="tab-2" class="tab-pane fade" role="tabpanel" aria-labelledby="education-tab">
+                            <div class="tl">
+                                <article class="tl-item">
+                                    <div class="tl-card">
+                                        <div class="tl-head">
+                                            <img class="tl-badge" src="img/rk-university.png" alt="R.K. University logo" width="160" height="160" style="object-fit:cover;padding:0">
+                                            <div class="tl-title">
+                                                <h4>Bachelor of Computer Applications</h4>
+                                                <span class="tl-org">R.K. University</span>
+                                            </div>
+                                            <span class="tl-date">2018 – 2021</span>
+                                        </div>
+                                        <p class="tl-note"><i class="fas fa-award" aria-hidden="true"></i> Graduated with Grade A</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -154,14 +342,77 @@
     <!-- Service / Expertise -->
     <div class="container-fluid section section-dark" id="service">
         <div class="container">
-            <div class="section-head reveal"><span class="section-eyebrow">Expertise</span><h2 class="section-title">What I <span class="hl">do</span></h2></div>
+            <div class="section-head reveal">
+                <span class="section-eyebrow">Expertise</span>
+                <h2 class="section-title">Technical <span class="hl">Expertise</span></h2>
+                <p class="text-muted mb-0">Backend engineering, databases and integrations, secure development, and product-focused delivery.</p>
+            </div>
             <div class="ex-grid">
-                <article class="ex-card reveal" style="--d:0ms"><span class="ex-num" aria-hidden="true">01</span><span class="ex-icon"><i class="fas fa-server" aria-hidden="true"></i></span><h3>Backend Development</h3><p>Robust server-side applications, APIs and scalable backend systems.</p><ul class="ex-tags"><li>Node.js</li><li>Laravel</li><li>REST</li></ul></article>
-                <article class="ex-card reveal" style="--d:60ms"><span class="ex-num" aria-hidden="true">02</span><span class="ex-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span><h3>SaaS Application Development</h3><p>Modular, maintainable and multi-tenant software architectures.</p><ul class="ex-tags"><li>Modular</li><li>Multi-tenant</li></ul></article>
-                <article class="ex-card reveal" style="--d:120ms"><span class="ex-num" aria-hidden="true">03</span><span class="ex-icon"><i class="fas fa-database" aria-hidden="true"></i></span><h3>Database Architecture</h3><p>Optimized database structures, queries and caching.</p><ul class="ex-tags"><li>MySQL</li><li>Redis</li></ul></article>
-                <article class="ex-card reveal" style="--d:180ms"><span class="ex-num" aria-hidden="true">04</span><span class="ex-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span><h3>Application Security</h3><p>Secure authentication, access control, MFA and session management.</p><ul class="ex-tags"><li>JWT</li><li>MFA</li><li>SSO</li></ul></article>
-                <article class="ex-card reveal" style="--d:240ms"><span class="ex-num" aria-hidden="true">05</span><span class="ex-icon"><i class="fas fa-cloud" aria-hidden="true"></i></span><h3>Cloud Integration</h3><p>Cloud services, storage, email infrastructure and deployment workflows.</p><ul class="ex-tags"><li>AWS</li></ul></article>
-                <article class="ex-card reveal" style="--d:300ms"><span class="ex-num" aria-hidden="true">06</span><span class="ex-icon"><i class="fas fa-globe" aria-hidden="true"></i></span><h3>Web Application Development</h3><p>Dynamic websites, CMS platforms and business web applications.</p><ul class="ex-tags"><li>CMS</li><li>WordPress</li><li>Blade</li></ul></article>
+                <article class="ex-card ex-wide reveal" style="--d:0ms">
+                    <span class="ex-num" aria-hidden="true">01</span>
+                    <div class="ex-split">
+                        <div>
+                            <span class="ex-icon"><i class="fa fa-server" aria-hidden="true"></i></span>
+                            <h3>Backend Development</h3>
+                            <p>Build robust server-side applications and REST APIs that power web and mobile products.</p>
+                            <ul class="ex-tags"><li>Node.js</li><li>TypeScript</li><li>Laravel</li></ul>
+                        </div>
+                        <div class="ex-code" aria-hidden="true"><div class="ex-code-bar"><i></i><i></i><i></i><span>match.controller.ts</span></div>
+<pre><code><span class="k">export async function</span> <span class="f">getMatch</span>(id: <span class="t">string</span>) {
+  <span class="k">const</span> cached = <span class="k">await</span> redis.<span class="f">get</span>(id);
+  <span class="k">if</span> (cached) <span class="k">return</span> JSON.<span class="f">parse</span>(cached);
+
+  <span class="k">const</span> match = <span class="k">await</span> Match.<span class="f">findByPk</span>(id);
+  <span class="k">await</span> redis.<span class="f">set</span>(id,
+    JSON.<span class="f">stringify</span>(match), <span class="t">'EX'</span>, <span class="n">60</span>);
+  <span class="k">return</span> match;
+}</code></pre></div>
+                    </div>
+                </article>
+                <article class="ex-card reveal" style="--d:80ms">
+                    <span class="ex-num" aria-hidden="true">02</span>
+                    <span class="ex-icon"><i class="fa fa-sitemap" aria-hidden="true"></i></span>
+                    <h3>SaaS &amp; Architecture</h3>
+                    <p>Design modular, multi-tenant architectures that keep features maintainable and reusable.</p>
+                    <ul class="ex-tags"><li>Modular</li><li>MVC</li><li>Multi-tenant</li></ul>
+                </article>
+                <article class="ex-card reveal" style="--d:0ms">
+                    <span class="ex-num" aria-hidden="true">03</span>
+                    <span class="ex-icon"><i class="fa fa-database" aria-hidden="true"></i></span>
+                    <h3>Database &amp; Caching</h3>
+                    <p>Design efficient schemas, optimize queries and add caching for fast, reliable data access.</p>
+                    <ul class="ex-tags"><li>MySQL</li><li>Redis</li><li>Sequelize</li></ul>
+                </article>
+                <article class="ex-card reveal" style="--d:80ms">
+                    <span class="ex-num" aria-hidden="true">04</span>
+                    <span class="ex-icon"><i class="fa fa-shield-alt" aria-hidden="true"></i></span>
+                    <h3>Application Security</h3>
+                    <p>Secure authentication, access control, MFA and session management across platforms.</p>
+                    <ul class="ex-tags"><li>JWT</li><li>MFA</li><li>SSO</li></ul>
+                </article>
+                <article class="ex-card reveal" style="--d:160ms">
+                    <span class="ex-num" aria-hidden="true">05</span>
+                    <span class="ex-icon"><i class="fa fa-plug" aria-hidden="true"></i></span>
+                    <h3>Cloud &amp; Integrations</h3>
+                    <p>Connect third-party data, storage and email services, and support deployment workflows.</p>
+                    <ul class="ex-tags"><li>AWS</li><li>Third-party APIs</li><li>CMS</li></ul>
+                </article>
+                <article class="ex-card ex-full reveal" style="--d:0ms">
+                    <span class="ex-num" aria-hidden="true">06</span>
+                    <div class="ex-proof">
+                        <div class="ex-proof-text">
+                            <span class="ex-icon"><i class="fa fa-tachometer-alt" aria-hidden="true"></i></span>
+                            <h3>Performance &amp; Reliability</h3>
+                            <p>Diagnose issues, improve response times with caching and query tuning, and support dependable releases.</p>
+                            <ul class="ex-tags"><li>Caching</li><li>Debugging</li><li>Optimization</li></ul>
+                        </div>
+                        <dl class="ex-stats">
+                            <div><dt>3.3M</dt><dd>Active users on the LNB website</dd></div>
+                            <div><dt>13M</dt><dd>LNB website page views</dd></div>
+                            <div><dt>428K</dt><dd>Gloucestershire Cricket active users</dd></div>
+                        </dl>
+                    </div>
+                </article>
             </div>
         </div>
     </div>
@@ -169,9 +420,12 @@
     <!-- Projects -->
     <div class="container-xxl section" id="project">
         <div class="container">
-            <div class="section-head reveal"><span class="section-eyebrow">Selected work</span><h2 class="section-title">Featured <span class="hl">projects</span></h2></div>
+            <div class="row g-4 mb-4 align-items-end reveal">
+                <div class="col-lg-8"><span class="section-eyebrow">Selected work</span><h2 class="section-title mb-2">Featured <span class="hl">projects</span></h2><p class="text-muted mb-0">Sports platforms, business websites and CMS projects.</p></div>
+                <div class="col-lg-4 d-flex justify-content-lg-end"><button type="button" class="btn btn-outline-primary" id="viewAllProjects" data-bs-toggle="modal" data-bs-target="#allProjectsModal">View all projects <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></button></div>
+            </div>
             <div class="portfolio-carousel owl-carousel" role="region" aria-label="Projects">
-                <div class="portfolio-item">
+                <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
                         <img src="img/project-lnb.webp" class="img-fluid portfolio-image" alt="LNB – Basketball Sports Platform" width="1600" height="900" decoding="async">
                         <span class="portfolio-chip">Sports</span>
@@ -186,7 +440,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="portfolio-item">
+                <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
                         <img src="img/project-glos.webp" class="img-fluid portfolio-image" alt="Gloucestershire County Cricket Club" width="1600" height="900" decoding="async">
                         <span class="portfolio-chip">Sports</span>
@@ -201,7 +455,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="portfolio-item">
+                <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
                         <img src="img/project-welshfire.webp" class="img-fluid portfolio-image" alt="Welsh Fire Cricket" width="1600" height="900" decoding="async">
                         <span class="portfolio-chip">Sports</span>
@@ -216,7 +470,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="portfolio-item">
+                <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
                         <img src="img/project-glamorgan.webp" class="img-fluid portfolio-image" alt="Glamorgan County Cricket Club" width="1600" height="900" decoding="async">
                         <span class="portfolio-chip">Sports</span>
@@ -231,7 +485,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="portfolio-item">
+                <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
                         <img src="img/project-hitz.webp" class="img-fluid portfolio-image" alt="HiTZ Cricket" width="1600" height="900" decoding="async">
                         <span class="portfolio-chip">Sports</span>
@@ -246,7 +500,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="portfolio-item">
+                <div class="portfolio-item" data-category="commerce">
                     <div class="portfolio-img">
                         <img src="img/project-sahyog.jpg" class="img-fluid portfolio-image" alt="Sahyog Seeds – Corporate Website" width="1600" height="900" decoding="async">
                         <span class="portfolio-chip">Agriculture</span>
@@ -261,7 +515,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="portfolio-item">
+                <div class="portfolio-item" data-category="commerce">
                     <div class="portfolio-img">
                         <img src="img/project-maska.jpg" class="img-fluid portfolio-image" alt="Maska Icecream – Business Website" width="1600" height="900" decoding="async">
                         <span class="portfolio-chip">Business</span>
@@ -276,7 +530,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="portfolio-item">
+                <div class="portfolio-item" data-category="productivity">
                     <div class="portfolio-img">
                         <img src="img/project-cleantrack.jpg" class="img-fluid portfolio-image" alt="Cleantrack – Business CMS" width="1600" height="900" decoding="async">
                         <span class="portfolio-chip">Product</span>
@@ -289,6 +543,25 @@
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- All Projects -->
+    <div class="modal fade projects-modal" id="allProjectsModal" tabindex="-1" aria-labelledby="allProjectsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable project-modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h2 class="modal-title display-6" id="allProjectsModalLabel">All Projects</h2>
+                        <p class="text-muted mb-0">Browse projects by category.</p>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close projects"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-category-filters" id="projectCategoryFilters" role="group" aria-label="Filter projects by category"></div>
+                    <div class="project-gallery-grid" id="allProjectsGrid" role="region" aria-label="Project results" aria-live="polite"></div>
                 </div>
             </div>
         </div>
@@ -401,11 +674,8 @@
     <div class="container-fluid bg-dark text-white py-4">
         <div class="container">
             <div class="row">
-                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <div class="col-12 text-center">
                     &copy; <a class="border-bottom text-secondary" href="index.html#home">Rahul Parakhiya</a>, Backend &amp; Full-Stack Developer.
-                </div>
-                <div class="col-md-6 text-center text-md-end">
-                    Designed with <i class="fa fa-heart text-danger" aria-hidden="true"></i> and attention to detail.
                 </div>
             </div>
         </div>
@@ -437,6 +707,14 @@
             window.location.href = `mailto:parakhiyarahul025@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
         });
     </script>
+    <nav class="app-tabs" aria-label="Quick navigation">
+        <a href="#home" class="active" aria-current="page"><i class="fas fa-home" aria-hidden="true"></i><span>Home</span></a>
+        <a href="#skill"><i class="fas fa-layer-group" aria-hidden="true"></i><span>Skills</span></a>
+        <a href="#project"><i class="fas fa-th-large" aria-hidden="true"></i><span>Projects</span></a>
+        <a href="case-studies.html"><i class="fas fa-book-open" aria-hidden="true"></i><span>Cases</span></a>
+        <a href="#contact"><i class="fas fa-envelope" aria-hidden="true"></i><span>Contact</span></a>
+    </nav>
+    <script src="js/mobile.js" defer></script>
 </body>
 
 </html>

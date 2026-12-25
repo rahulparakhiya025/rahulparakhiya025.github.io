@@ -157,14 +157,8 @@
     var projectCategories = [
         { key: 'all', label: 'All projects' },
         { key: 'sports', label: 'Sports' },
-        { key: 'sports-tech', label: 'Sports Tech' },
-        { key: 'travel', label: 'Travel & Booking' },
-        { key: 'finance', label: 'Finance' },
-        { key: 'commerce', label: 'Commerce' },
-        { key: 'health', label: 'Health & Wellness' },
-        { key: 'entertainment', label: 'Entertainment' },
-        { key: 'productivity', label: 'Productivity' },
-        { key: 'communication', label: 'Communication' }
+        { key: 'commerce', label: 'Business' },
+        { key: 'productivity', label: 'Product' }
     ];
     var $projectFilters = $('#projectCategoryFilters');
     var $projectGallery = $('#allProjectsGrid');
@@ -209,7 +203,7 @@
 
             var $sourceImage = $source.find('.portfolio-image').first();
             var $sourceContent = $source.find('.portfolio-content').first();
-            var $sourceLinks = $source.find('.portfolio-btn a');
+            var $sourceLinks = $source.find('.portfolio-btn a[data-action-label]');
             var title = $sourceContent.find('h4').text().trim();
             var $card = $('<article>', {
                 class: 'project-gallery-card',
@@ -233,7 +227,7 @@
             $('<h3>').text(title).appendTo($body);
             $('<p>').text($sourceContent.find('p').text().trim()).appendTo($body);
 
-            var $appStoreLink = $sourceLinks.eq(1);
+            var $appStoreLink = $sourceLinks.eq(0);
             if ($appStoreLink.length) {
                 var $action = $('<a>', {
                     class: 'btn btn-outline-primary btn-sm',

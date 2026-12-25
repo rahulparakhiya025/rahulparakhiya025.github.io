@@ -3168,3 +3168,10 @@
 #project .portfolio-chip{left:14px;right:auto;}
 
 #project .portfolio-btn{justify-content:center;}
+
+/* All-projects popup artwork */
+.project-gallery-image,.project-gallery-image img{aspect-ratio:16/9;}
+
+/* Hero badges sit low so they never cover the face */
+.hero-chip-top{top:auto;bottom:17%;}
+.hero-chip-bottom{bottom:5%;}
