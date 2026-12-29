@@ -12,9 +12,6 @@
     spinner();
     
     
-    // Initiate the wowjs
-    new WOW().init();
-
     var scrollAnimationFrame = null;
     var originalScrollBehavior = '';
     var scrollBehaviorOverridden = false;
@@ -139,21 +136,6 @@
     });
     
 
-    $(".portfolio-carousel").owlCarousel({
-        autoplay: !window.matchMedia('(prefers-reduced-motion: reduce)').matches,
-        autoplayTimeout: 5500,
-        autoplayHoverPause: true,
-        smartSpeed: 700,
-        margin: 24,
-        dots: true,
-        loop: true,
-        responsive: {
-            0: { items: 1 },
-            640: { items: 2 },
-            992: { items: 3 }
-        }
-    });
-
     var projectCategories = [
         { key: 'all', label: 'All projects' },
         { key: 'sports', label: 'Sports' },
@@ -191,7 +173,7 @@
             $projectFilters.append($button);
         });
 
-        $('.portfolio-carousel .owl-item:not(.cloned) .portfolio-item').each(function () {
+        $('.portfolio-carousel .portfolio-item').each(function () {
             var $source = $(this);
             var category = $source.attr('data-category');
             var categoryLabel = projectCategories.find(function (item) {

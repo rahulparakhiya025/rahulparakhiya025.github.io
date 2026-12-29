@@ -19,32 +19,31 @@
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <!-- Icon Font Stylesheet -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
     <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
     <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
-    <link href="css/mobile.css" rel="stylesheet">
-    <meta name="theme-color" content="#6244C5">
+    <link href="css/theme.css" rel="stylesheet">
+    <meta name="theme-color" content="#07070f">
 </head>
 
 <body>
-    <!-- Spinner -->
-    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
-            <span class="sr-only">Loading...</span>
-        </div>
+    <div class="backdrop" aria-hidden="true"></div>
+    <!-- Intro -->
+    <div id="loader" aria-hidden="true">
+        <div class="loader-name"><span>RAHUL</span>PARAKHIYA</div>
+        <div class="loader-bar"><span></span></div>
+        <div class="loader-count">0</div>
     </div>
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light fixed-top site-nav" aria-label="Main navigation">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav" aria-label="Main navigation">
         <div class="container">
             <span class="nav-side d-none d-lg-block" aria-hidden="true"></span>
             <button type="button" class="navbar-toggler ms-auto" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
@@ -73,7 +72,7 @@
     <header class="hero" id="home">
         <div class="container">
             <div class="row align-items-center g-5">
-                <div class="col-lg-7 wow fadeInLeft" data-wow-delay="0.1s">
+                <div class="col-lg-7 rise">
                     <span class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>Based in Ahmedabad, Gujarat, India</span>
                     <h1 class="hero-title">Rahul Parakhiya</h1>
                     <p class="hero-role">Backend &amp; Full-Stack Developer</p>
@@ -90,7 +89,7 @@
                         <div><dt>Auth</dt><dd>Security &amp; MFA</dd></div>
                     </dl>
                 </div>
-                <div class="col-lg-5 wow fadeInRight" data-wow-delay="0.3s">
+                <div class="col-lg-5 rise rise-late">
                     <div class="hero-visual">
                         <div class="hero-photo">
                             <img src="img/rahul-blazer.webp" alt="Rahul Parakhiya" width="1024" height="1385">
@@ -122,7 +121,6 @@
             </div>
             <div class="impact-grid">
                 <article class="impact-card impact-revenue impact-wide reveal">
-                    <span class="about-orb about-orb-1" aria-hidden="true"></span>
                     <div class="impact-tag"><i class="fas fa-basketball-ball" aria-hidden="true"></i>Flagship platform</div>
                     <h3>LNB: French professional basketball</h3>
                     <p>Backend APIs for matches, competitions, teams and players, with third-party sports data, Redis caching, push notifications and secure authentication.</p>
@@ -178,8 +176,6 @@
             <div class="row g-4">
                 <div class="col-lg-5 reveal" style="--d:50ms">
                     <div class="about-highlight">
-                        <span class="about-orb about-orb-1" aria-hidden="true"></span>
-                        <span class="about-orb about-orb-2" aria-hidden="true"></span>
                         <div class="about-years"><span data-count="4.5" data-decimals="1">4.5</span><sup>+</sup></div>
                         <p class="about-years-label">years of backend development</p>
                         <p class="about-highlight-text">I contribute across the backend lifecycle: solution design, API development, database work, third-party integration, release and optimization. My focus is maintainable code, dependable performance and secure systems built with frontend, QA and product partners.</p>
@@ -424,7 +420,8 @@
                 <div class="col-lg-8"><span class="section-eyebrow">Selected work</span><h2 class="section-title mb-2">Featured <span class="hl">projects</span></h2><p class="text-muted mb-0">Sports platforms, business websites and CMS projects.</p></div>
                 <div class="col-lg-4 d-flex justify-content-lg-end"><button type="button" class="btn btn-outline-primary" id="viewAllProjects" data-bs-toggle="modal" data-bs-target="#allProjectsModal">View all projects <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></button></div>
             </div>
-            <div class="portfolio-carousel owl-carousel" role="region" aria-label="Projects">
+            <!-- Project data: js/projects.js builds the 3D stage from these cards -->
+            <div class="portfolio-carousel" hidden>
                 <div class="portfolio-item" data-category="sports">
                     <div class="portfolio-img">
                         <img src="img/project-lnb.webp" class="img-fluid portfolio-image" alt="LNB – Basketball Sports Platform" width="1600" height="900" decoding="async">
@@ -646,7 +643,6 @@
                         <a href="#" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
                     </div>
                     <div class="contact-cv">
-                        <span class="about-orb about-orb-1" aria-hidden="true"></span>
                         <h3>Prefer a résumé first?</h3>
                         <p>Download my CV for a quick overview of experience, skills and projects.</p>
                         <a href="assets/Rahul_Parakhiya_Resume.pdf" download class="btn btn-light about-cta"><i class="fas fa-download me-2" aria-hidden="true"></i>Download CV</a>
@@ -682,17 +678,21 @@
     </div>
 
     <!-- Back to Top -->
-    <a href="#home" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+    <a href="#home" class="back-to-top" aria-label="Back to top"><span class="btt-core" aria-hidden="true"><span class="btt-arrow">^</span><span class="btt-value">0%</span></span></a>
 
     <!-- Scripts -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
     <script src="lib/owlcarousel/owl.carousel.min.js"></script>
     <script src="lib/lightbox/js/lightbox.min.js"></script>
     <script src="js/main.js"></script>
     <script src="js/ui.js" defer></script>
+    <script src="js/showcase.js" defer></script>
+    <script src="js/projects.js" defer></script>
+    <script src="js/testimonials.js" defer></script>
+    <script type="module" src="js/hero-scene.js"></script>
+    <script src="js/motion.js" defer></script>
+    <script src="js/loader.js" defer></script>
     <script>
         document.getElementById("contactForm").addEventListener("submit", function(e) {
             e.preventDefault();

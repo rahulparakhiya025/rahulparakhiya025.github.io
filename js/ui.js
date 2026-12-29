@@ -15,6 +15,13 @@
         var max = document.documentElement.scrollHeight - window.innerHeight;
         var p = max > 0 ? Math.min(window.scrollY / max, 1) : 0;
         fill.style.transform = 'scaleX(' + p + ')';
+        // the back-to-top button doubles as a scroll gauge
+        var top = document.querySelector('.back-to-top');
+        if (top) {
+            top.style.setProperty('--p', p);
+            var value = top.querySelector('.btt-value');
+            if (value) { value.textContent = Math.round(p * 100) + '%'; }
+        }
         ticking = false;
     };
     window.addEventListener('scroll', function () {
