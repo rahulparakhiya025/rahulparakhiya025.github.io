@@ -1,3 +1,14 @@
+// Years of experience, worked out from today's date in half-year steps (4.5+, then 5+, ...)
+document.querySelectorAll('[data-since]').forEach(function (el) {
+    var since = el.getAttribute('data-since').split('-');
+    var today = new Date();
+    var months = (today.getFullYear() - Number(since[0])) * 12 + today.getMonth() + 1 - Number(since[1]);
+    var years = Math.floor(months / 6) / 2;
+    el.setAttribute('data-count', years);
+    el.setAttribute('data-decimals', years % 1 ? 1 : 0);
+    el.textContent = years;
+});
+
 (function ($) {
     "use strict";
 

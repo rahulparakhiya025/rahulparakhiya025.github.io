@@ -1,4 +1,4 @@
-// Section animations: year counter, flowing lines and skill columns.
+// Section animations: year counter and skill columns.
 (function () {
     "use strict";
 
@@ -47,29 +47,6 @@
             });
         });
     }
-
-    /* ---------- A line that draws itself between sections ---------- */
-    var lines = [];
-    ['#about', '#service', '#testimonial', '#contact'].forEach(function (selector, n) {
-        var section = document.querySelector(selector);
-        if (!section) { return; }
-        var flow = make('div', 'flow-line' + (n % 2 ? ' flip' : ''));
-        flow.setAttribute('aria-hidden', 'true');
-        flow.innerHTML = '<svg viewBox="0 0 1200 160" preserveAspectRatio="none">' +
-            '<path d="M0 20 C 260 20, 300 140, 600 80 S 960 20, 1200 140"/></svg>';
-        section.parentNode.insertBefore(flow, section);
-        lines.push(flow);
-    });
-    var draw = function () {
-        lines.forEach(function (line) {
-            var r = line.getBoundingClientRect();
-            var p = reduce ? 1 : Math.min(Math.max((window.innerHeight - r.top) / (window.innerHeight * 0.6), 0), 1);
-            line.style.setProperty('--p', p);
-        });
-    };
-    window.addEventListener('scroll', draw, { passive: true });
-    window.addEventListener('resize', draw);
-    draw();
 
     /* ---------- Skills: two columns drifting in opposite directions ---------- */
     var grid = document.querySelector('#skill .row.g-3');

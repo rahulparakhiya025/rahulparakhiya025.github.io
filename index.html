@@ -144,12 +144,23 @@
                 </article>
                 <article class="impact-card reveal" style="--d:0ms">
                     <div class="impact-tag"><i class="fas fa-chart-line" aria-hidden="true"></i>Growth</div>
-                    <h3>LNB: website audience</h3>
-                    <div class="impact-ring">
-                        <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="ring-bg" cx="50" cy="50" r="42"></circle><circle class="ring-fg" cx="50" cy="50" r="42" style="--off:0.13"></circle></svg>
-                        <div class="impact-ring-text">+<span data-count="322">322</span>%</div>
+                    <h3>LNB: website page views</h3>
+                    <div class="growth">
+                        <div class="growth-value">+<span data-count="52.2" data-decimals="1">52.2</span>%</div>
+                        <!-- one line from the previous year (100) up to the latest (152.2, +52.2%); the curve in between is only a shape -->
+                        <div class="growth-chart" role="img" aria-label="Website page views grew by 52.2 percent from the previous year to the latest year">
+                            <div class="growth-plot">
+                                <svg viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true">
+                                    <defs><linearGradient id="growthFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38e1ff" stop-opacity=".4"/><stop offset="1" stop-color="#38e1ff" stop-opacity="0"/></linearGradient><linearGradient id="growthLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38e1ff"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs>
+                                    <path class="growth-area" d="M4 49 C 130 49, 170 12, 296 12 L 296 120 L 4 120 Z" fill="url(#growthFill)"/>
+                                    <path class="growth-line" d="M4 49 C 130 49, 170 12, 296 12" fill="none" stroke="url(#growthLine)"/>
+                                </svg>
+                                <i class="growth-dot from"></i><i class="growth-dot to"></i>
+                            </div>
+                            <div class="growth-axis"><span>Previous year</span><span>Latest year</span></div>
+                        </div>
                     </div>
-                    <p class="impact-label">Year-on-year growth in website active users.</p>
+                    <p class="impact-label">Year-on-year growth in website page views, now at 13M.</p>
                     <p class="impact-source">LNB website key metrics.</p>
                 </article>
                 <article class="impact-card impact-wide reveal" style="--d:100ms">
@@ -176,7 +187,7 @@
             <div class="row g-4">
                 <div class="col-lg-5 reveal" style="--d:50ms">
                     <div class="about-highlight">
-                        <div class="about-years"><span data-count="4.5" data-decimals="1">4.5</span><sup>+</sup></div>
+                        <div class="about-years"><span data-count="4.5" data-decimals="1" data-since="2022-03">4.5</span><sup>+</sup></div>
                         <p class="about-years-label">years of backend development</p>
                         <p class="about-highlight-text">I contribute across the backend lifecycle: solution design, API development, database work, third-party integration, release and optimization. My focus is maintainable code, dependable performance and secure systems built with frontend, QA and product partners.</p>
                         <a class="btn btn-light about-cta" href="case-studies.html">Explore case studies <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></a>
@@ -691,6 +702,9 @@
     <script src="js/projects.js" defer></script>
     <script src="js/testimonials.js" defer></script>
     <script type="module" src="js/hero-scene.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="js/scroll-anim.js" defer></script>
     <script src="js/motion.js" defer></script>
     <script src="js/loader.js" defer></script>
     <script>
@@ -715,6 +729,7 @@
         <a href="#contact"><i class="fas fa-envelope" aria-hidden="true"></i><span>Contact</span></a>
     </nav>
     <script src="js/mobile.js" defer></script>
+<script src="js/blank-windows.js" defer></script>
 </body>
 
 </html>

@@ -57,14 +57,4 @@
     }, { passive: true });
     document.documentElement.addEventListener('pointerleave', clear);
 
-    // Buttons lean toward the pointer
-    document.querySelectorAll('.hero-btn, .nav-cta').forEach(function (button) {
-        button.addEventListener('pointermove', function (e) {
-            var r = button.getBoundingClientRect();
-            var x = e.clientX - r.left - r.width / 2;
-            var y = e.clientY - r.top - r.height / 2;
-            button.style.transform = 'translate(' + x * 0.18 + 'px,' + y * 0.3 + 'px)';
-        });
-        button.addEventListener('pointerleave', function () { button.style.transform = ''; });
-    });
 })();
